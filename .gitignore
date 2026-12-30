@@ -1,0 +1,32 @@
+# Local Python and IDE files
+.venv/
+venv/
+vendor/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+# Packaging
+dist/
+build/
+release/
+*.spec
+*.exe
+*.zip
+# Local settings and logs
+.env
+.env.*
+*.log
+*.tmp
+*.lock
+widget_pos.json
+state.json
+Thumbs.db
+Desktop.ini
+.DS_Store
